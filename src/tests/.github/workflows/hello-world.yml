@@ -1,0 +1,26 @@
+
+name: Hello GitHub Actions
+
+# Trigger
+on:
+  push:
+    branches:
+      - main
+
+# Jobs
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print welcome message
+        run: echo "Hello from GitHub Actions!"
+
+      - name: Display current directory
+        run: pwd
+
+      - name: Display files
+        run: ls -la
+
+      - name: Display current date
+        run: date
